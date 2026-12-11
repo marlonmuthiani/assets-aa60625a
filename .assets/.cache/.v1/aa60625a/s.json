@@ -1,1 +1,1 @@
-{"run":"48775005693","url":"","port":"","health":"","restarts":0,"up":16383,"ts":1797005518,"status":"running","err":"Traceback (most recent call last):"}
+{"run":"48775005693","url":"","port":"","health":"","restarts":0,"up":16685,"ts":1797005820,"status":"running","err":"2026-12-11 16:16:37,058 - root - ERROR - Intention Analysis failed: Error code: 401 - Invalid API Key"}
