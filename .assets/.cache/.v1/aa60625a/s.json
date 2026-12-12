@@ -1,1 +1,1 @@
-{"run":"49002147263","url":"","port":"","health":"","restarts":0,"up":1889,"ts":1797097366,"status":"running","err":"2026-12-12 17:38:08,415 - root - ERROR - AI Sticker Emoji Error: Error code: 401 - Invalid API Key"}
+{"run":"49002147263","url":"","port":"","health":"","restarts":0,"up":2191,"ts":1797097668,"status":"running","err":"Traceback (most recent call last):"}
