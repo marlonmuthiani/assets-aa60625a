@@ -1,1 +1,1 @@
-{"run":"49002147263","url":"","port":"","health":"","restarts":0,"up":683,"ts":1797096160,"status":"running","err":""}
+{"run":"49002147263","url":"","port":"","health":"","restarts":0,"up":985,"ts":1797096462,"status":"running","err":"2026-12-12 17:27:38,503 - root - ERROR - Error with model openai/gpt-oss-120b using client <openai.AsyncOpenAI object at 0x767bb71e9480>: Error code: 401 - Invalid API Key"}
